@@ -74,6 +74,15 @@
    "image": "shotgun"
   },
   {
+   "date": "2026-12-02",
+   "category": "銃器メーカー",
+   "source": "サベージ（英語）",
+   "title": "サベージ、22クリードムーア口径のライフル9機種を出荷開始",
+   "summary": "アメリカの銃器メーカー、サベージが、22クリードムーア弾を使うボルトアクションライフルの出荷を始めました。110シリーズの7機種とAXIS 2シリーズの2機種で、軽い猟用の型も含まれます。アメリカ国内の販売店向けの発表です。",
+   "url": "https://savagearms.com/news/savage-arms-22-creedmoor-rifles-now-shipping-to-dealers-and-retailers-nationwide",
+   "image": "rifle"
+  },
+  {
    "date": "2026-11-27",
    "category": "スコープ・備品",
    "source": "March Scopes",
@@ -119,6 +128,15 @@
    "image": "safety"
   },
   {
+   "date": "2026-10-14",
+   "category": "スコープ・備品",
+   "source": "ホーナディ（英語）",
+   "title": "ホーナディ、2027年の弾の新製品を発表",
+   "summary": "アメリカの弾メーカー、ホーナディが2027年の新製品を発表しました。猟用ライフル弾の「Precision Hunter」に、6.8ウェスタン口径の176グレインが加わります。小型の22ホーネット口径の弾も追加されます。",
+   "url": "https://press.hornady.com/release/2026/10/14/hornady-announces-new-products-for-2027/",
+   "image": "ammo"
+  },
+  {
    "date": "2026-10-13",
    "category": "法令・事故・狩猟",
    "source": "千葉県",
@@ -137,6 +155,15 @@
    "image": "lock"
   },
   {
+   "date": "2026-08-19",
+   "category": "スコープ・備品",
+   "source": "ウィンチェスター（英語）",
+   "title": "ウィンチェスター、競技用の弾「Super Match」を発表",
+   "summary": "ウィンチェスターが、競技用の弾の新しいシリーズを発表しました。ライフル弾には308ウィンチェスターや6.5クリードムーアなどがあり、12番の散弾も3種類そろいます。",
+   "url": "https://winchester.com/en/Support/Media/In-The-News/2026/08/19/Winchester-Announces-Super-Match-Line-of-Premium-Competition-Ammunition",
+   "image": "ammo"
+  },
+  {
    "date": "2026-07-22",
    "category": "法令・事故・狩猟",
    "source": "東京都ライフル射撃協会",
@@ -153,6 +180,15 @@
    "summary": "米国のボルテックスのドットサイトで、赤か緑の点を選べます。太陽電池付きの型もあり、散弾銃にも取り付けられます。米国での価格は149.99ドルからです。",
    "url": "https://www.theoutdoorwire.com/releases/2026/07/vortex-launches-new-crossfire-ii-red-dots/",
    "image": "dotsight"
+  },
+  {
+   "date": "2026-01-08",
+   "category": "スコープ・備品",
+   "source": "フェデラル（英語）",
+   "title": "フェデラル、2026年に散弾の新製品を25種類以上発売",
+   "summary": "アメリカの弾メーカー、フェデラルが2026年の散弾の新製品を発表しました。クレー射撃向けの「All-American」は12番と20番があり、水鳥猟向けの新しいシリーズも加わります。",
+   "url": "https://www.federalpremium.com/nr26_FP_Federal_ShotshellAmmo_In_2026_FNL.html",
+   "image": "ammo"
   }
  ]
 }
