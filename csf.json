@@ -1,0 +1,63 @@
+{
+ "updated": "2026-12-28",
+ "asof": "2026-12-25",
+ "total": 57,
+ "cities": [
+  [
+   "鴨川市",
+   44
+  ],
+  [
+   "君津市",
+   7
+  ],
+  [
+   "南房総市",
+   3
+  ],
+  [
+   "鋸南町",
+   2
+  ],
+  [
+   "木更津市",
+   1
+  ]
+ ],
+ "latest": "12月25日に、鴨川市で2頭、君津市で1頭、南房総市で1頭の感染が新たに確認されました。",
+ "local": "木更津市では、11月17日に死亡していた1頭の感染が確認されました。県の地図（12月25日時点）では、木更津市の広い範囲と袖ケ浦市の一部が感染確認区域に入っています。",
+ "map": "https://www.pref.chiba.lg.jp/chikusan/toncholera/r8/images/261225inoshishi.jpg",
+ "timeline": [
+  [
+   "2026-12-25",
+   "県内の確認が57例になる",
+   "https://www.pref.chiba.lg.jp/chikusan/toncholera/r8/261225.html"
+  ],
+  [
+   "2026-12-01",
+   "南房総市で初めて確認",
+   "https://www.pref.chiba.lg.jp/chikusan/press/2026/261201.html"
+  ],
+  [
+   "2026-11-17",
+   "木更津市で初めて確認",
+   "https://www.pref.chiba.lg.jp/chikusan/press/2026/261117.html"
+  ],
+  [
+   "2026-11-10",
+   "鋸南町で初めて確認",
+   "https://www.pref.chiba.lg.jp/chikusan/press/2026/261110.html"
+  ],
+  [
+   "2026-11-05",
+   "君津市で初めて確認",
+   "https://www.pref.chiba.lg.jp/chikusan/press/2026/261105.html"
+  ],
+  [
+   "2026-10-10",
+   "鴨川市の2頭で、県内の野生イノシシで初めて確認",
+   "https://www.pref.chiba.lg.jp/chikusan/press/2026/261011.html"
+  ]
+ ],
+ "box": "12月25日時点で、県内の確認は57例です。木更津市と袖ケ浦市にも、感染確認区域に入っている所があります。"
+}
