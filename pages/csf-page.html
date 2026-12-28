@@ -20,6 +20,12 @@ try{
 const r=await fetch("https://raw.githubusercontent.com/hellocat2-cloud/ryoju-news/main/csf.json",{cache:"no-cache"});
 if(!r.ok)return;
 const d=await r.json();
+const now=new Date(Date.now()+324e5).toISOString().slice(0,10);
+if(d.until){if(now>d.until){
+const c=document.querySelector(".cs"),q=document.createElement("p"),l=document.createElement("a");
+q.textContent="この特集は、猟期の終わりとともに終了しました。最新の状況は千葉県のホームページをご覧ください。";q.style.paddingTop="32px";
+l.textContent="千葉県「豚熱について」";l.href="https://www.pref.chiba.lg.jp/chikusan/toncholera/index.html";
+c.replaceChildren(q,l);return}}
 const $=function(i){return document.getElementById(i)};
 const el=function(t,s,p){const e=document.createElement(t);e.textContent=s;p.append(e);return e};
 const p=function(s){return s.split("-").map(Number)};

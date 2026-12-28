@@ -6,6 +6,8 @@ try{
 const r=await fetch("https://raw.githubusercontent.com/hellocat2-cloud/ryoju-news/main/csf.json",{cache:"no-cache"});
 if(!r.ok)return;
 const d=await r.json();
+const now=new Date(Date.now()+324e5).toISOString().slice(0,10);
+if(d.until){if(now>d.until){document.querySelector(".csbox").remove();return}}
 if(d.box)document.getElementById("csbox-text").textContent=d.box;
 }catch(e){}
 })();</script>
