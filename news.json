@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "category": "狩猟犬・ジビエ",
+   "source": "両丹日日新聞",
+   "title": "ジビエの利活用推進を　福知山ＪＣが市に提言、猟師の育成など求める",
+   "summary": "京都府の福知山青年会議所が、シカやイノシシの肉の活用を進める提言書を福知山市に出しました。猟友会の会員は半数以上が70歳以上で、今後5年から10年で半分に減ると見込まれています。新しい狩猟者の受け入れや装備の費用の支援、処理施設の共同利用などを求めています。",
+   "url": "https://www.ryoutan.co.jp/articles/2026/12/99420/",
+   "image": "gibier",
+   "region": "国内"
+  },
   {
    "date": "2026-12-28",
    "category": "法令・事故・狩猟",
@@ -19,6 +29,36 @@
    "summary": "ドイツ北部のニーダーザクセン州では、2026年7月から、家畜を襲うオオカミや住宅地に近づくオオカミを捕獲しやすくする規則が始まりました。これまでに約30件の許可が出て、実際に撃たれたのは2頭です。猟期は2月末に終わり、その後に州が結果を検証します。",
    "url": "https://butenunbinnen.de/nachrichten/wolf-abschuss-bilanz-niedersachsen-100.html",
    "image": "wolf",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "法令・事故・狩猟",
+   "source": "ワシントン州魚類野生生物局（英語）",
+   "title": "アメリカ・ワシントン州のガン猟で散弾銃の誤射、1人が大けが",
+   "summary": "ワシントン州で12月25日、家族3人でガン猟をしていたときに、16歳の少年の散弾銃が誤って発射されました。20歳の男性が上半身にけがをして手術を受けています。州の野生生物の取り締まり機関が調べています。",
+   "url": "https://wdfw.wa.gov/newsroom/wdfw-statement/skagit-county-hunting-incident-results-serious-injury",
+   "image": "safety",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "狩猟犬・ジビエ",
+   "source": "JÄGER（ドイツ語）",
+   "title": "ドイツで猟犬7頭目の死亡、イノシシからうつるオーエスキー病",
+   "summary": "ドイツ西部のラインラント・プファルツ州で、追い込み猟に出た猟犬がオーエスキー病（仮性狂犬病）になり、安楽死の処置を受けました。州内で7頭目です。イノシシからうつる病気で、犬には治療法がなく、ほぼ確実に死に至ります。記事は、犬をイノシシにできるだけ触れさせず、生の肉や内臓を与えないよう呼びかけています。",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/pseudowut-siebter-jagdhund-in-rheinland-pfalz-gestorben/",
+   "image": "dog",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "法令・事故・狩猟",
+   "source": "JÄGER（ドイツ語）",
+   "title": "ドイツの警察、酒を飲んでガン猟をしていた猟師の銃と許可証を押収",
+   "summary": "ドイツ東部のザクセン州で、ガン猟をしていた43歳の猟師から、警察の検査で基準を超えるアルコールが検出されました。警察は銃と弾、許可証を押収し、狩猟を担当する役所に知らせました。車で猟場に来ていたため、飲酒運転の疑いでも調べられています。",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/gaensejagd-polizei-stoppt-angetrunkenen-jaeger/",
+   "image": "police",
    "region": "海外"
   },
   {
