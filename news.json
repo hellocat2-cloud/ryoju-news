@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "date": "2026-12-28",
@@ -42,6 +42,16 @@
    "region": "海外"
   },
   {
+   "date": "2026-12-24",
+   "category": "法令・事故・狩猟",
+   "source": "WAFF（英語）",
+   "title": "アメリカの警察、クリスマスイブのカモ猟で起きた銃の事故を説明",
+   "summary": "アメリカのアラバマ州ガンターズビルで、カモ猟をしていた男性の銃が誤って発射され、弾が男性の手に当たりました。地元の警察署長によると、男性は治療のためヘリコプターで病院に運ばれました。",
+   "url": "https://waff.com/2026/12/24/man-injured-christmas-eve-hunting-accident",
+   "image": "safety",
+   "region": "海外"
+  },
+  {
    "date": "2026-12-23",
    "category": "狩猟犬・ジビエ",
    "source": "千葉県",
@@ -72,6 +82,16 @@
    "region": "海外"
   },
   {
+   "date": "2026-12-22",
+   "category": "法令・事故・狩猟",
+   "source": "Outdoor News（英語）",
+   "title": "アメリカ・モンタナ州の密猟事件、30年の狩猟禁止を含む判決",
+   "summary": "モンタナ州の野生生物の取り締まり機関が、3年にわたる密猟の捜査の結果を発表しました。州外から来た2人が、夜にライトで照らして撃つ、車から撃つ、禁猟期に撃つなどの違反で有罪になり、合わせて1万8千ドルを超える支払いと長い期間の狩猟禁止を命じられました。きっかけは、銃声と車の明かりに気づいた住民の通報でした。",
+   "url": "https://www.outdoornews.com/2026/12/22/two-men-get-30-year-hunting-ban-for-poaching-in-montana/",
+   "image": "court",
+   "region": "海外"
+  },
+  {
    "date": "2026-12-21",
    "category": "狩猟犬・ジビエ",
    "source": "Shooting UK（英語）",
@@ -92,6 +112,16 @@
    "region": "国内"
   },
   {
+   "date": "2026-12-05",
+   "category": "法令・事故・狩猟",
+   "source": "WFSB（英語）",
+   "title": "アメリカ・コネチカット州のシカ猟で1人死亡、警察が2人を訴追",
+   "summary": "コネチカット州ノースブランフォードの私有地の森で、シカ猟に関係する発砲により29歳の男性が亡くなりました。警察は、過失致死などの疑いで1人、証拠を隠した疑いなどでもう1人を訴追したと発表しました。警察によると、狩猟の許可や免許がなく、目立つオレンジ色の服装をしていたのは1人だけでした。",
+   "url": "https://www.wfsb.com/2026/12/06/investigation-underway-after-fatal-hunting-related-shooting-police-say/",
+   "image": "police",
+   "region": "海外"
+  },
+  {
    "date": "2026-12-04",
    "category": "法令・事故・狩猟",
    "source": "彦根経済新聞",
@@ -100,6 +130,16 @@
    "url": "https://hikone.keizai.biz/headline/814",
    "image": "bear",
    "region": "国内"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "法令・事故・狩猟",
+   "source": "ロストック警察本部（ドイツ語）",
+   "title": "ドイツの警察、解体されたイノシシ3頭の発見で密猟の疑いを捜査",
+   "summary": "ドイツ北部ロストックの市内の林で、肉を取り除かれたイノシシ3頭の死がいが見つかりました。通行人の通報で確認した警察は、密猟の疑いで捜査を始め、狩猟を担当する役所にも知らせました。",
+   "url": "https://www.presseportal.de/blaulicht/pm/108746/6403207",
+   "image": "police",
+   "region": "海外"
   },
   {
    "date": "2026-12-02",
@@ -162,6 +202,16 @@
    "region": "国内"
   },
   {
+   "date": "2026-11-24",
+   "category": "法令・事故・狩猟",
+   "source": "1News（英語）",
+   "title": "ニュージーランドの警察、密猟の疑いで2人を逮捕し猟犬も押収",
+   "summary": "ニュージーランド北島のマヒアで、見回り中の警察官が、鎖を切られた門の近くで車を見つけました。その後、猟犬2頭を連れて林から出てきた2人を逮捕し、銃を含む猟の道具、車、猟犬を押収しました。警察は、違法な狩猟を見かけたら通報するよう呼びかけています。",
+   "url": "https://www.1news.co.nz/2026/11/24/two-men-arrested-dogs-seized-over-alleged-poaching-in-mahia/",
+   "image": "police",
+   "region": "海外"
+  },
+  {
    "date": "2026-11-09",
    "category": "狩猟犬・ジビエ",
    "source": "兵庫県",
@@ -170,6 +220,16 @@
    "url": "https://web.pref.hyogo.lg.jp/nk20/info.html",
    "image": "dog",
    "region": "国内"
+  },
+  {
+   "date": "2026-11-03",
+   "category": "法令・事故・狩猟",
+   "source": "ドイツの警察発表（ドイツ語）",
+   "title": "ドイツの追い込み猟で猟師1人が死亡、警察が捜査",
+   "summary": "ドイツ南西部の森で行われた追い込み猟で、48歳の猟師が見張り台で亡くなっているのが見つかりました。体に銃による傷があり、警察は複数の銃を押収して、いくつかの可能性を調べていると発表しました。同じ猟では、別の猟師がイノシシに襲われて大けがをしています。発表の時点で、原因はわかっていません。",
+   "url": "https://www.presseportal.de/blaulicht/pm/117683/6383652",
+   "image": "police",
+   "region": "海外"
   },
   {
    "date": "2026-10-30",
@@ -202,6 +262,16 @@
    "region": "国内"
   },
   {
+   "date": "2026-10-15",
+   "category": "法令・事故・狩猟",
+   "source": "カナダ連邦警察（英語）",
+   "title": "カナダの警察、道路から発砲した狩猟者を訴追",
+   "summary": "カナダ東部のニューファンドランド・ラブラドール州で、狩猟の服装をした人が道路から撃っていると通報がありました。警察は61歳の狩猟者を銃の不注意な使用の疑いで訴追し、銃を押収しました。この州では、道路の上から撃つことや、道路を越えて撃つことは違法だと注意を呼びかけています。",
+   "url": "https://rcmp.ca/en/nl/news/2026/10/4357880",
+   "image": "police",
+   "region": "海外"
+  },
+  {
    "date": "2026-10-14",
    "category": "銃器・弾薬",
    "source": "ホーナディ（英語）",
@@ -230,6 +300,16 @@
    "url": "https://www.maff.go.jp/j/tokei/kouhyou/jibie/pdf/jibie_25.pdf",
    "image": "gibier",
    "region": "国内"
+  },
+  {
+   "date": "2026-09-29",
+   "category": "法令・事故・狩猟",
+   "source": "イギリス政府（英語）",
+   "title": "イギリス、猟銃の所持者に病気の警察への報告を義務づけ",
+   "summary": "イギリス政府が、銃と散弾銃の所持証明の手続きを厳しくしました。証明の有効期間中に、関係する病気の診断や治療を受けたり、持病が悪くなったりしたときは、警察に報告しなければなりません。申請のときは、同居する人全員と、銃を保管する可能性のある別宅も申告します。",
+   "url": "https://www.gov.uk/government/news/government-strengthens-firearms-licensing-safeguards",
+   "image": "document",
+   "region": "海外"
   },
   {
    "date": "2026-09-25",
