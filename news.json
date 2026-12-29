@@ -12,6 +12,16 @@
    "region": "国内"
   },
   {
+   "date": "2026-12-28",
+   "category": "法令・事故・狩猟",
+   "source": "buten un binnen（ドイツ語）",
+   "title": "ドイツ・ニーダーザクセン州、オオカミ猟の新しい規則で捕獲は2頭",
+   "summary": "ドイツ北部のニーダーザクセン州では、2026年7月から、家畜を襲うオオカミや住宅地に近づくオオカミを捕獲しやすくする規則が始まりました。これまでに約30件の許可が出て、実際に撃たれたのは2頭です。猟期は2月末に終わり、その後に州が結果を検証します。",
+   "url": "https://butenunbinnen.de/nachrichten/wolf-abschuss-bilanz-niedersachsen-100.html",
+   "image": "wolf",
+   "region": "海外"
+  },
+  {
    "date": "2026-12-25",
    "category": "法令・事故・狩猟",
    "source": "財務省",
@@ -49,6 +59,16 @@
    "summary": "アメリカのアラバマ州ガンターズビルで、カモ猟をしていた男性の銃が誤って発射され、弾が男性の手に当たりました。地元の警察署長によると、男性は治療のためヘリコプターで病院に運ばれました。",
    "url": "https://waff.com/2026/12/24/man-injured-christmas-eve-hunting-accident",
    "image": "safety",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "法令・事故・狩猟",
+   "source": "Interlochen Public Radio（英語）",
+   "title": "アメリカ・ミシガン州のシカの捕獲数が5.6％増加、病気で大きく減った地域も",
+   "summary": "ミシガン州の2026年のシカの捕獲数は、途中の集計で22万8972頭となり、前の年より5.6％増えました。一方、小さな虫がうつすシカの病気が15の郡で確認され、特に被害の大きかったジャクソン郡では捕獲数が約65％減っています。",
+   "url": "https://www.interlochenpublicradio.org/2026-12-24/michigan-deer-harvest-rises-in-2026-but-ehd-hits-jackson-county-hard",
+   "image": "deer",
    "region": "海外"
   },
   {
@@ -99,6 +119,36 @@
    "summary": "イギリスのケネルクラブが、2026年の犬の登録数をまとめました。12月初めまでの集計で、アイリッシュ・セッターは前の年の合計より約19％、ジャーマン・ワイヤーヘアード・ポインターは25％増えています。最も多いのはラブラドール・レトリバーです。",
    "url": "https://www.shootinguk.co.uk/news/gundog-breed-registrations-2026-irish-setter/",
    "image": "dog",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "法令・事故・狩猟",
+   "source": "メリーランド州（英語）",
+   "title": "アメリカ・メリーランド州、2週間の銃猟期でシカ2万6944頭を捕獲",
+   "summary": "メリーランド州が、シカの銃猟期の結果を発表しました。2週間の捕獲数は前の年より2.5％少なく、角のあるオスは増え、角のないシカは減っています。州は、捕獲数は天候や餌の量、病気などで年ごとに変わると説明しています。",
+   "url": "https://news.maryland.gov/dnr/2026/12/18/maryland-hunters-harvest-26944-deer-during-2026-two-week-firearms-season/",
+   "image": "deer",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "法令・事故・狩猟",
+   "source": "ニュージーランド自然保護省（英語）",
+   "title": "ニュージーランドの野生ヤギ狩猟大会、700人以上が1万頭余りを捕獲",
+   "summary": "ニュージーランドの自然保護省と狩猟者の団体が開いた全国大会で、700人以上が参加し、野生のヤギ1万117頭を捕獲しました。増えたヤギから自然を守る取り組みで、ヤギの捕獲を望む土地の持ち主と狩猟者をつなぐ役割もありました。",
+   "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/from-first-hunts-to-conservation-action-every-tail-counted/",
+   "image": "goat",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "狩猟犬・ジビエ",
+   "source": "Farmers Weekly（英語）",
+   "title": "ニュージーランド、野生のシカ肉の加工施設を計画し収益を自然保護に",
+   "summary": "ニュージーランド南島のテアナウで、狩猟と自然保護に取り組む財団が、野生のシカを処理する非営利の施設を計画しています。肉は食料支援の団体などに届け、販売の収益は国立公園の自然保護に使います。着工は来年の見込みです。",
+   "url": "https://www.farmersweekly.co.nz/news/3m-te-anau-venison-processing-plant-to-support-conservation/",
+   "image": "gibier",
    "region": "海外"
   },
   {
@@ -212,6 +262,16 @@
    "region": "海外"
   },
   {
+   "date": "2026-11-24",
+   "category": "法令・事故・狩猟",
+   "source": "CIRS Group（英語）",
+   "title": "EU、狩猟と屋外射撃での鉛の散弾を2033年12月から禁止へ",
+   "summary": "EUが、鉛を1％以上含む散弾の使用と販売を制限する規則を決めました。狩猟と屋外のスポーツ射撃での禁止は、2033年12月7日に始まります。ライフル弾とスラッグ弾は対象外で、条件を満たす射撃場での競技には例外があります。",
+   "url": "https://www.cirs-group.com/en/chemicals/eu-amends-reach-regulation-annex-xvii-restrictions-on-the-placing-on-the-market-and-use-of-lead-shot-to-apply-from-december-2033",
+   "image": "ammo",
+   "region": "海外"
+  },
+  {
    "date": "2026-11-09",
    "category": "狩猟犬・ジビエ",
    "source": "兵庫県",
@@ -322,6 +382,16 @@
    "region": "国内"
   },
   {
+   "date": "2026-08-31",
+   "category": "狩猟犬・ジビエ",
+   "source": "Shore News Network（英語）",
+   "title": "アメリカ・ペンシルベニア州の狩猟者、過去最多の約134トンのシカ肉を寄付",
+   "summary": "ペンシルベニア州の狩猟者が、2025年から2026年の猟期に、8382頭分のシカ肉を寄付しました。約120万食分にあたり、過去最多です。認定された加工業者が処理し、食料を必要とする人を支える団体に届けています。",
+   "url": "https://www.shorenewsnetwork.com/pennsylvania-hunters-donate-record-294844-pounds-of-venison-to-fight-hunger/",
+   "image": "gibier",
+   "region": "海外"
+  },
+  {
    "date": "2026-08-19",
    "category": "銃器・弾薬",
    "source": "ウィンチェスター（英語）",
@@ -349,6 +419,36 @@
    "summary": "米国のボルテックスのドットサイトで、赤か緑の点を選べます。太陽電池付きの型もあり、散弾銃にも取り付けられます。米国での価格は149.99ドルからです。",
    "url": "https://www.theoutdoorwire.com/releases/2026/07/vortex-launches-new-crossfire-ii-red-dots/",
    "image": "dotsight",
+   "region": "海外"
+  },
+  {
+   "date": "2026-05-21",
+   "category": "狩猟犬・ジビエ",
+   "source": "So Chasse（フランス語）",
+   "title": "フランス下院、国産ジビエの活用を農業の法律案に加える修正を可決",
+   "summary": "フランスの下院が、国産の野生動物の肉の活用を、農業の将来計画に加える修正案を可決しました。狩猟者の全国団体の資料によると、フランスでは利用できる大型の獲物の肉のうち、市場に出るのは7.2％にとどまります。",
+   "url": "https://www.sochasse.fr/defendre-la-chasse/chasse-societe/amendement-historique-la-filiere-gibier-reconnue-dans-la-strategie-de-reconquete-agricole-et-alimentaire-francaise/",
+   "image": "gibier",
+   "region": "海外"
+  },
+  {
+   "date": "2026-04-10",
+   "category": "狩猟犬・ジビエ",
+   "source": "ドイツ狩猟連盟（ドイツ語）",
+   "title": "ドイツのジビエ消費は約2万トン、一番人気はイノシシ",
+   "summary": "ドイツの狩猟者の団体によると、2024年から2025年の猟の年度に、国内で1万9594トンのジビエが食べられました。最も多いのはイノシシで、ノロジカが続きます。団体は、近くの狩猟者や販売店を探せるサイトで、400以上の料理も紹介しています。",
+   "url": "https://www.jagdverband.de/wild-die-grillsaison-starten",
+   "image": "gibier",
+   "region": "海外"
+  },
+  {
+   "date": "2026-01-13",
+   "category": "狩猟犬・ジビエ",
+   "source": "アーガイル・アンド・ビュート地方議会（英語）",
+   "title": "イギリス・スコットランドの小学校、給食に地元のシカ肉",
+   "summary": "スコットランドのインヴァレリー小学校の給食に、地元でとれた野生のシカ肉が加わりました。2025年に島の学校で始めた取り組みが好評で、広げたものです。子どもたちの試食では、ハンバーガーとボロネーゼが人気でした。",
+   "url": "https://argyll-bute.gov.uk/news/2026/jan/local-venison-hits-menu-inveraray-primary-school",
+   "image": "gibier",
    "region": "海外"
   },
   {
