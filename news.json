@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "date": "2026-12-30",
@@ -10,6 +10,36 @@
    "url": "https://www.ryoutan.co.jp/articles/2026/12/99420/",
    "image": "gibier",
    "region": "国内"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "法令・事故・狩猟",
+   "source": "WUSF（英語）",
+   "title": "アメリカ・フロリダ州の公有地のクマ猟が終了、39頭を捕獲",
+   "summary": "フロリダ州の野生生物の機関が、12月5日から行った公有地でのクマ猟の結果を発表しました。途中の集計で39頭が捕獲され、10月から続く私有地での猟でも12頭がとれています。許可証は合わせて193枚で、正式な集計は2027年の初めに出る予定です。",
+   "url": "https://wusf.org/environment/2026-12-30/floridas-bear-hunt-on-public-lands-ends-with-39-killed-fwc-reports",
+   "image": "bear",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "法令・事故・狩猟",
+   "source": "メリーランド州（英語）",
+   "title": "アメリカ・メリーランド州の天然資源警察、秋の狩猟の取り締まりを報告",
+   "summary": "メリーランド州の天然資源警察が、9月から11月までの取り締まりをまとめました。私有地での無断の狩猟、夜にライトで照らす猟、禁止された餌を使ったクマ猟、銃を持てない人の狩猟などの例が紹介されています。",
+   "url": "https://news.maryland.gov/dnr/2026/12/30/maryland-natural-resources-police-report-fall-2026/",
+   "image": "police",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "法令・事故・狩猟",
+   "source": "insideBW（ドイツ語）",
+   "title": "ドイツ南西部、オオカミの捕獲を1月6日まで停止",
+   "summary": "ドイツのバーデン・ビュルテンベルク州が、北シュバルツバルトにいるオオカミ1頭の捕獲を1月6日まで止めると約束しました。自然保護団体の申し立てを、裁判所が審理するためです。このオオカミは12月に犬を襲ったとされ、州が捕獲の命令を出していました。命令そのものは残っています。",
+   "url": "https://www.insidebw.de/grindi-land-setzt-jagd-auf-hornisgrinde-wolf-bis-6-januar-aus",
+   "image": "wolf",
+   "region": "海外"
   },
   {
    "date": "2026-12-28",
@@ -310,6 +340,16 @@
    "url": "https://www.cirs-group.com/en/chemicals/eu-amends-reach-regulation-annex-xvii-restrictions-on-the-placing-on-the-market-and-use-of-lead-shot-to-apply-from-december-2033",
    "image": "ammo",
    "region": "海外"
+  },
+  {
+   "date": "2026-11-23",
+   "category": "狩猟犬・ジビエ",
+   "source": "カリウド",
+   "title": "茂原ジビエセンターとは｜捕獲から販売まで一貫、猟師の負担はどう減る",
+   "summary": "千葉県茂原市に、イノシシやシカの回収、食肉への処理、販売をまとめて行う「茂原ジビエセンター」が11月5日に開業しました。猟師の負担を減らし、とれた獲物を生かすねらいです。県内の豚熱の感染確認区域では、イノシシの肉の出荷や持ち出しに制限があります。",
+   "url": "https://kariudo.jp/wildlife-damage-control/mobara-gibier-center-ikkan-shori/",
+   "image": "gibier",
+   "region": "国内"
   },
   {
    "date": "2026-11-09",
