@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "date": "2026-12-30",
@@ -42,6 +42,16 @@
    "region": "海外"
   },
   {
+   "date": "2026-12-29",
+   "category": "銃器・弾薬",
+   "source": "Syren USA（英語）",
+   "title": "女性向け散弾銃のSyren、2027年の新製品2機種を発表",
+   "summary": "女性向けの散弾銃を作るSyrenが、2027年に出荷する2機種を紹介しました。「Autumn Elite」は、女性の体格に合わせた狩猟用の水平二連銃です。「Elos B2 Notte」は、狩猟とクレー射撃の両方に使える銃で、これまでの機種より価格を抑えています。",
+   "url": "https://syrenusa.com/syren-2027-stepping-it-up-for-the-new-year",
+   "image": "shotgun",
+   "region": "海外"
+  },
+  {
    "date": "2026-12-28",
    "category": "法令・事故・狩猟",
    "source": "君津市",
@@ -69,6 +79,16 @@
    "summary": "ワシントン州で12月25日、家族3人でガン猟をしていたときに、16歳の少年の散弾銃が誤って発射されました。20歳の男性が上半身にけがをして手術を受けています。州の野生生物の取り締まり機関が調べています。",
    "url": "https://wdfw.wa.gov/newsroom/wdfw-statement/skagit-county-hunting-incident-results-serious-injury",
    "image": "safety",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "法令・事故・狩猟",
+   "source": "Shooting UK（英語）",
+   "title": "イギリス・スコットランド、小規模農家のシカ捕獲の権利拡大は準備が続く",
+   "summary": "スコットランドでは、2026年の法律で、小さな農地を借りて営む人が自分の農地や森でシカを捕獲できる権利が広がります。政府の報告書は、始める前にさらに準備が必要だとしました。地主との対立が深まらないようにするためで、始まる日は決まっていません。",
+   "url": "https://www.shootinguk.co.uk/news/crofters-deer-culling-rights-report/",
+   "image": "deer",
    "region": "海外"
   },
   {
@@ -479,6 +499,16 @@
    "summary": "ウィンチェスターが、競技用の弾の新しいシリーズを発表しました。ライフル弾には308ウィンチェスターや6.5クリードムーアなどがあり、12番の散弾も3種類そろいます。",
    "url": "https://winchester.com/en/Support/Media/In-The-News/2026/08/19/Winchester-Announces-Super-Match-Line-of-Premium-Competition-Ammunition",
    "image": "ammo",
+   "region": "海外"
+  },
+  {
+   "date": "2026-08-05",
+   "category": "法令・事故・狩猟",
+   "source": "AmmoLand（英語）",
+   "title": "アメリカ・イリノイ州、1月1日からシカ猟で3発までのライフルを解禁",
+   "summary": "イリノイ州で、シカ猟のライフルを単発に限る決まりが変わり、2027年1月1日から3発まで装填できる銃を使えるようになりました。使える弾には、口径や薬莢の長さなどの条件があります。弾倉と薬室を合わせて3発以下にする必要があります。",
+   "url": "https://www.ammoland.com/2026/08/illinois-ends-single-shot-deer-rifle-rule-2027/",
+   "image": "document",
    "region": "海外"
   },
   {
