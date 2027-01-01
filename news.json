@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "date": "2027-01-01",
@@ -20,6 +20,36 @@
    "url": "https://www.kisasode-ryoyu.org/shotgun-specs/",
    "image": "shotgun",
    "region": "国内"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "法令・事故・狩猟",
+   "source": "JÄGER（ドイツ語）",
+   "title": "スウェーデン、事故に遭った動物を追う狩猟者の登録簿にサイバー攻撃",
+   "summary": "警察の依頼で、交通事故などで傷ついた野生動物を追う狩猟者の登録簿が、12月に攻撃を受けた疑いです。約4000人分の住所や銃の所持に関する情報が含まれるとされます。警察は、情報が流出した証拠はまだないものの、否定もできないとしています。",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/cyberangriff-daten-von-nachsuchenfuehrern-betroffen/",
+   "image": "lock",
+   "region": "海外"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "銃器・弾薬",
+   "source": "Gun Digest（英語）",
+   "title": "トライスターの自動式散弾銃「Viper G3」など、1月の新製品を紹介",
+   "summary": "アメリカの銃の専門誌が、1月の新製品をまとめました。トライスターの自動式散弾銃「Viper G3」は、内部の部品を強くし、操作する部分を大きくした新しいシリーズです。12番、20番、28番、410番があります。CZの狩猟用ボルト式カービン「600+」なども載っています。",
+   "url": "https://gundigest.com/article/new-guns-and-gear-january-2027",
+   "image": "shotgun",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "法令・事故・狩猟",
+   "source": "CBS News（英語）",
+   "title": "アメリカ・ペンシルベニア州、車の窓からシカを撃った密猟の疑いで情報を募集",
+   "summary": "12月29日の夜、車が民家の庭に入り、乗っていた人が窓からクロスボウでシカを撃つ様子が、防犯カメラに映っていました。州の狩猟を管理する機関が密猟の疑いで調べており、車や人物についての情報を呼びかけています。",
+   "url": "https://www.cbsnews.com/pittsburgh/news/poaching-huntingdon-county-suv-crossbow/",
+   "image": "police",
+   "region": "海外"
   },
   {
    "date": "2026-12-30",
@@ -219,6 +249,16 @@
    "summary": "モンタナ州の野生生物の取り締まり機関が、3年にわたる密猟の捜査の結果を発表しました。州外から来た2人が、夜にライトで照らして撃つ、車から撃つ、禁猟期に撃つなどの違反で有罪になり、合わせて1万8千ドルを超える支払いと長い期間の狩猟禁止を命じられました。きっかけは、銃声と車の明かりに気づいた住民の通報でした。",
    "url": "https://www.outdoornews.com/2026/12/22/two-men-get-30-year-hunting-ban-for-poaching-in-montana/",
    "image": "court",
+   "region": "海外"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "法令・事故・狩猟",
+   "source": "ニューヨーク州環境保全局（英語）",
+   "title": "アメリカ・ニューヨーク州、シカの病気の調査のため1月に特別猟期",
+   "summary": "シカの慢性消耗病（CWD）が見つかった地域で、1月2日から31日まで特別な猟期が設けられます。対象は4つの郡の一部で、捕獲できるのは角のないシカだけです。捕獲したシカは必ず検査に出し、病気の広がりを調べます。",
+   "url": "https://dec.ny.gov/news/press-releases/2026/12/dec-announces-extended-deer-hunting-season-in-chronic-wasting-disease-containment-areas",
+   "image": "deer",
    "region": "海外"
   },
   {
